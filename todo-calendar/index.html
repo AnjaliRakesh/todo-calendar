@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>📅 To-Do List + Calendar</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1>📅 To-Do List + Calendar</h1>
+
+    <!-- Date Picker -->
+    <div class="date-picker">
+      <label for="task-date">Select Date:</label>
+      <input type="date" id="task-date" />
+    </div>
+
+    <!-- Task Input -->
+    <div class="task-input">
+      <input type="text" id="task-text" placeholder="Enter your task..." />
+      <button id="add-btn">Add Task</button>
+    </div>
+
+    <!-- Task List -->
+    <ul id="task-list"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
